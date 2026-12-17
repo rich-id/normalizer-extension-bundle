@@ -1,5 +1,5 @@
 name: Tests
-on: [pull_request]
+on: [push, pull_request]
 
 jobs:
     build-and-test:
@@ -15,7 +15,7 @@ jobs:
                   docker compose -f docker-compose.yml -f .github/docker-compose.yml up -d
 
             - name: Cache multiple paths
-              uses: actions/cache@v2
+              uses: actions/cache@v3
               with:
                   path: |
                       **/vendor

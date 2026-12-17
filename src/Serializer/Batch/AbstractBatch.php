@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace RichCongress\NormalizerExtensionBundle\Serializer\Batch;
 
 use Psr\Cache\CacheItemPoolInterface;
+use RichId\CacheBundle\Domain\Cache\CacheKey;
 use Symfony\Contracts\Service\Attribute\Required;
 
 /** @template T */
@@ -82,7 +83,7 @@ abstract class AbstractBatch
             return;
         }
 
-        $cacheItem = $this->cache->getItem(\get_class($this) . (string) $key)->set($value);
+        $cacheItem = $this->cache->getItem(CacheKey::escape(\get_class($this) . (string) $key))->set($value);
         $cacheItem->expiresAfter(new \DateInterval($cacheLifetime));
 
         $this->cache->save($cacheItem);
@@ -99,6 +100,6 @@ abstract class AbstractBatch
             return null;
         }
 
-        return $this->cache->getItem(\get_class($this) . (string) $key)->get();
+        return $this->cache->getItem(CacheKey::escape(\get_class($this) . (string) $key))->get();
     }
 }

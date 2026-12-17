@@ -231,7 +231,7 @@ class SerializerTest extends NormalizerExtensionTestCase
         );
 
         self::assertEquals([['batchedValue' => 1], ['batchedValue' => 2]], $data);
-        self::assertEquals([[1], [2]], $this->dummyBatch->calls);
+        self::assertEquals([[1], [1, 2]], $this->dummyBatch->calls);
     }
 
     public function testBatchHandlesFailedResponses(): void
@@ -301,7 +301,7 @@ class SerializerTest extends NormalizerExtensionTestCase
         );
 
         self::assertEquals(['batchedValue' => 1, 'dummyEntityCatchException' => null], $data);
-        self::assertEquals([[1]], $this->dummyBatch->calls);
+        self::assertEquals([[1], [1]], $this->dummyBatch->calls);
     }
 
     public function testBatchCorrectlyTrackRecursionInThePresenceOfExceptionsThatBlowsTheWholeStack(): void

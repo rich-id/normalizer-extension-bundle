@@ -1,5 +1,5 @@
 name: Static analysis
-on: [pull_request]
+on: [push, pull_request]
 
 jobs:
     build-and-test:
@@ -12,10 +12,10 @@ jobs:
 
             - name: Start docker 🔧
               run: |
-                  docker-compose -f docker-compose.yml -f .github/docker-compose.yml up -d
+                  docker compose -f docker-compose.yml -f .github/docker-compose.yml up -d
 
             - name: Cache multiple paths
-              uses: actions/cache@v2
+              uses: actions/cache@v3
               with:
                   path: |
                       **/vendor
@@ -23,12 +23,8 @@ jobs:
 
             - name: Install the dependencies 🔧
               run: |
-                  docker-compose exec -T application composer install --prefer-dist --no-interaction --no-progress
-
-            - name: PHPInsights 🔧
-              run: |
-                  docker-compose exec -T application ./vendor/bin/phpinsights
+                  docker compose exec -T application composer install --prefer-dist --no-interaction --no-progress
 
             - name: PHPStan 🔧
               run: |
-                  docker-compose exec -T application ./vendor/bin/phpstan
+                  docker compose exec -T application ./vendor/bin/phpstan

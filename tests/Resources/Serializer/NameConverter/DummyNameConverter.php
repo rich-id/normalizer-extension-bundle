@@ -19,7 +19,7 @@ class DummyNameConverter implements AdvancedNameConverterInterface
      *
      * @param array<string, mixed> $context
      */
-    public function normalize(string $propertyName, string $class = null, string $format = null, array $context = [])
+    public function normalize(string $propertyName, ?string $class = null, ?string $format = null, array $context = []): string
     {
         return $propertyName . '_' . ($class ?? 'empty');
     }
@@ -29,7 +29,7 @@ class DummyNameConverter implements AdvancedNameConverterInterface
      *
      * @param array<string, mixed> $context
      */
-    public function denormalize(string $propertyName, string $class = null, string $format = null, array $context = [])
+    public function denormalize(string $propertyName, ?string $class = null, ?string $format = null, array $context = []): string
     {
         return $propertyName . '_' . ($class ?? 'empty');
     }

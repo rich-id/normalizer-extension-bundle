@@ -18,7 +18,8 @@
         "symfony/dependency-injection": "^6.0 || ^7.0",
         "symfony/http-kernel": "^6.0 || ^7.0",
         "symfony/serializer": "^6.0 || ^7.0",
-        "richcongress/bundle-toolbox": "^2.0"
+        "richcongress/bundle-toolbox": "^2.0",
+        "rich-id/cache-bundle": "^0.3.1"
     },
     "require-dev": {
         "php-coveralls/php-coveralls": "^2.1",
@@ -26,7 +27,8 @@
         "richcongress/test-suite": "^0.2",
         "roave/security-advisories": "dev-latest",
         "symfony/property-access": "^6.0 || ^7.0",
-        "symfony/yaml": "^6.0 || ^7.0"
+        "symfony/yaml": "^6.0 || ^7.0",
+        "phpstan/extension-installer": "^1.4"
     },
     "autoload": {
         "psr-4": {
@@ -62,7 +64,8 @@
     },
     "config": {
         "allow-plugins": {
-            "dealerdirect/phpcodesniffer-composer-installer": true
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "phpstan/extension-installer": true
         }
     }
 }

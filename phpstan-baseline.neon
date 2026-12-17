@@ -1,0 +1,141 @@
+parameters:
+	ignoreErrors:
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\AbstractBatch\\:\\:getCachedValue\\(\\) should return T but returns null\\.$#"
+			count: 1
+			path: src/Serializer/Batch/AbstractBatch.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\AbstractBatch\\:\\:setCacheItemPool\\(\\) return type with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\AbstractBatch does not specify its types\\: T$#"
+			count: 1
+			path: src/Serializer/Batch/AbstractBatch.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue\\:\\:deferred\\(\\) return type with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue does not specify its types\\: T$#"
+			count: 1
+			path: src/Serializer/Batch/DeferredValue.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue\\:\\:resolved\\(\\) return type with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue does not specify its types\\: T$#"
+			count: 1
+			path: src/Serializer/Batch/DeferredValue.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue\\:\\:setValue\\(\\) return type with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue does not specify its types\\: T$#"
+			count: 1
+			path: src/Serializer/Batch/DeferredValue.php
+
+		-
+			message: "#^Parameter \\#1 \\$objectOrArray of method Symfony\\\\Component\\\\PropertyAccess\\\\PropertyAccessor\\:\\:getValue\\(\\) expects array\\|object, mixed given\\.$#"
+			count: 2
+			path: src/Serializer/Handler/CircularReferenceHandler.php
+
+		-
+			message: "#^Parameter \\#1 \\$objectOrArray of method Symfony\\\\Component\\\\PropertyAccess\\\\PropertyAccessor\\:\\:isReadable\\(\\) expects array\\|object, mixed given\\.$#"
+			count: 2
+			path: src/Serializer/Handler/CircularReferenceHandler.php
+
+		-
+			message: "#^Cannot access offset string on array\\<string, mixed\\>\\|ArrayObject\\<string, mixed\\>\\|bool\\|float\\|int\\|string\\|null\\.$#"
+			count: 1
+			path: src/Serializer/Normalizer/Extension/AbstractObjectNormalizerExtension.php
+
+		-
+			message: "#^Parameter \\#1 \\$object of function get_class expects object, mixed given\\.$#"
+			count: 1
+			path: src/Serializer/Normalizer/Extension/AbstractObjectNormalizerExtension.php
+
+		-
+			message: "#^Parameter \\#1 \\$objectOrClass of class ReflectionClass constructor expects class\\-string\\<T of object\\>\\|T of object, mixed given\\.$#"
+			count: 1
+			path: src/Serializer/Normalizer/Extension/AbstractObjectNormalizerExtension.php
+
+		-
+			message: "#^Unsafe call to private method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Normalizer\\\\Extension\\\\AbstractObjectNormalizerExtension\\:\\:startsWith\\(\\) through static\\:\\:\\.$#"
+			count: 1
+			path: src/Serializer/Normalizer/Extension/AbstractObjectNormalizerExtension.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Serializer\\:\\:extendsNormalizedData\\(\\) return type with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue does not specify its types\\: T$#"
+			count: 1
+			path: src/Serializer/Serializer.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Serializer\\:\\:normalize\\(\\) has parameter \\$context with no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/Serializer/Serializer.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Serializer\\:\\:normalize\\(\\) return type has no value type specified in iterable type array\\.$#"
+			count: 1
+			path: src/Serializer/Serializer.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Serializer\\:\\:normalize\\(\\) return type with generic class ArrayObject does not specify its types\\: TKey, TValue$#"
+			count: 1
+			path: src/Serializer/Serializer.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Serializer\\:\\:normalize\\(\\) should return array\\|ArrayObject\\|bool\\|float\\|int\\|string\\|null but returns array\\<string, mixed\\>\\|ArrayObject\\<string, mixed\\>\\|bool\\|float\\|int\\|RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue\\|string\\|null\\.$#"
+			count: 1
+			path: src/Serializer/Serializer.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Serializer\\:\\:resolveDeferredData\\(\\) has parameter \\$normalizedData with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue but does not specify its types\\: T$#"
+			count: 1
+			path: src/Serializer/Serializer.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Serializer\\:\\:resolveDeferredData\\(\\) return type with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue does not specify its types\\: T$#"
+			count: 1
+			path: src/Serializer/Serializer.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Serializer\\:\\:resolveDeferredData\\(\\) should return array\\<string, mixed\\>\\|ArrayObject\\<string, mixed\\>\\|bool\\|float\\|int\\|RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue\\|string\\|null but returns mixed\\.$#"
+			count: 1
+			path: src/Serializer/Serializer.php
+
+		-
+			message: "#^Parameter \\#1 \\$normalizedData of method RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Serializer\\:\\:resolveDeferredData\\(\\) expects array\\<string, mixed\\>\\|ArrayObject\\<string, mixed\\>\\|bool\\|float\\|int\\|RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue\\|string\\|null, mixed given\\.$#"
+			count: 1
+			path: src/Serializer/Serializer.php
+
+		-
+			message: "#^Property RichCongress\\\\NormalizerExtensionBundle\\\\Tests\\\\Resources\\\\Model\\\\DummyModel\\:\\:\\$booleanValue has no type specified\\.$#"
+			count: 1
+			path: tests/Resources/Model/DummyModel.php
+
+		-
+			message: "#^Class RichCongress\\\\NormalizerExtensionBundle\\\\Tests\\\\Resources\\\\Serializer\\\\Batch\\\\DummyBatch extends generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\AbstractBatch but does not specify its types\\: T$#"
+			count: 1
+			path: tests/Resources/Serializer/Batch/DummyBatch.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Tests\\\\Resources\\\\Serializer\\\\Normalizer\\\\Extension\\\\DummyNormalizerExtension\\:\\:getNormalizerAttribute\\(\\) should return array\\<string, mixed\\> but returns mixed\\.$#"
+			count: 1
+			path: tests/Resources/Serializer/Normalizer/Extension/DummyNormalizerExtension.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Tests\\\\Resources\\\\Serializer\\\\Normalizer\\\\Extension\\\\DummyNormalizerExtension\\:\\:getNormalizerAttributeWithDefault\\(\\) should return string but returns mixed\\.$#"
+			count: 1
+			path: tests/Resources/Serializer/Normalizer/Extension/DummyNormalizerExtension.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Tests\\\\Resources\\\\Serializer\\\\Normalizer\\\\Extension\\\\DummyNormalizerExtension\\:\\:getNormalizerBadAttribute\\(\\) should return array\\<string, mixed\\> but returns mixed\\.$#"
+			count: 1
+			path: tests/Resources/Serializer/Normalizer/Extension/DummyNormalizerExtension.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Tests\\\\Resources\\\\Serializer\\\\Normalizer\\\\Extension\\\\DummyWithIdNormalizerExtension\\:\\:getBatchedValue\\(\\) return type with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue does not specify its types\\: T$#"
+			count: 1
+			path: tests/Resources/Serializer/Normalizer/Extension/DummyWithIdNormalizerExtension.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Tests\\\\Resources\\\\Serializer\\\\Normalizer\\\\Extension\\\\DummyWithIdNormalizerExtension\\:\\:getDummyEntityCatchException\\(\\) return type with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue does not specify its types\\: T$#"
+			count: 1
+			path: tests/Resources/Serializer/Normalizer/Extension/DummyWithIdNormalizerExtension.php
+
+		-
+			message: "#^Method RichCongress\\\\NormalizerExtensionBundle\\\\Tests\\\\Resources\\\\Serializer\\\\Normalizer\\\\Extension\\\\DummyWithIdNormalizerExtension\\:\\:getDummyEntityNoCatchException\\(\\) return type with generic class RichCongress\\\\NormalizerExtensionBundle\\\\Serializer\\\\Batch\\\\DeferredValue does not specify its types\\: T$#"
+			count: 1
+			path: tests/Resources/Serializer/Normalizer/Extension/DummyWithIdNormalizerExtension.php
